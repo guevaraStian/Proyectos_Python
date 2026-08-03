@@ -12,6 +12,7 @@ https://www.python.org/downloads/
 https://git-scm.com/
 ```
 
+
 Luego de tener instalado Python podemos ejecutar los siguientes comandos hasta llegar a la carpeta del proyecto y estando ahí ejecutamos los siguientes codigos.
 
 ```Terminal de comandos
@@ -19,6 +20,28 @@ cd
 python --version
 pip --version
 ```
+
+
+El comando de consola para intalar GIT en cada sistema operativo es el siguiente.
+
+WINDOWS
+```Windows
+winget install --id Git.Git -e --source winget
+```
+
+LINUX, Fedora, Arch Linux, CentOS
+```Linux Fedora, Arch Linux, CentOS
+sudo dnf install git -y
+sudo pacman -S git
+sudo yum install git -y
+```
+MAC
+```MAC
+brew install git
+```
+
+
+
 
 Despues de haber instalado python y confirmar la version, instalamos git y descargamos el proyecto. Se puede descargar los proyectos desde el boton verde que dice "code" y dowload o tambien otra forma es por medio de terminal de comandos desde un sistema operativo que tenga instalado git, son los mismos comandos para cada sistema operativo.
 ```Terminal de comandos
