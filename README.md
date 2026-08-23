@@ -5,7 +5,7 @@
 
 El siguiente repositorio tiene diferentes proyectos en el lenguaje python, con explicaciones de como funciona cada linea de codigo y como poner a funcionar cada software. En las carpetas hay codigo basico de python, programas con librerias diferentes de python, tambien un programa con django, un crud con python y mysql, y varios softwares de ciberseguridad.
 Los pasos para poner en ejecución son los siguientes
-Ir a la pagina web de Python y descargarlo para tu sistema operativo, escoger la opción "add path" con el fin de poder ejecutar comandos de Python en la terminal de comandos, y tambien descargarmos Git para las versiones del proyecto, en la siguientes 2 paginas web, se muestra donde descargar python y git en cada imtemto de actualizacion, se descarga la aplicacion en.
+Ir a la pagina web de Python y descargarlo para tu sistema operativo, escoger la opción "add path" con el fin de poder ejecutar comandos de Python en la terminal de comandos, y tambien descargarmos Git para las versiones del proyecto, en la siguientes 2 paginas web, se muestra donde descargar python y git en cada imtento de actualizacion, se descarga la aplicacion en.
 
 ```Pagina web
 https://www.python.org/downloads/
