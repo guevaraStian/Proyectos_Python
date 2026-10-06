@@ -52,7 +52,7 @@ Cd Proyectos_Python
 git push origin master
 ```
 
-Posteriormente ingresamos a la carpeta creada e instalamos las librerias y ejecutamos el proyecto.
+Posteriormente ingresamos a la carpeta creada e instalamos las librerias con el comando "pip install" y luego ejecutamos el proyecto con el comando "python".
 
 ```Terminal de comandos
 pip install <Libreria_Necesaria>
