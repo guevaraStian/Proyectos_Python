@@ -13,14 +13,14 @@ https://git-scm.com/
 ```
 
 
-Luego de tener instalado Python podemos ejecutar los siguientes comandos hasta llegar a la carpeta del proyecto y estando ahí ejecutamos los siguientes codigos.
+Luego de tener instalado Python podemos ejecutar los siguientes comandos y luego de haber descargado el archivo, entramos a la carpeta del proyecto y estando ahí ejecutamos los siguientes codigos.
 
 ```Terminal de comandos
 cd
 python --version
 pip --version
 ```
-
+Si no ha descargado el proyecto, ejecutamos los siguientes pasos.
 
 El comando de consola para intalar GIT en cada sistema operativo es el siguiente.
 
